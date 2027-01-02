@@ -1,1 +1,113 @@
-[]
+[
+ {
+  "pmid": "43264106",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Hendricksen MR et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fneur.2026.1978595",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Machbarkeit als Prinzip übertragbar, Transferenzyme US-spezifische Reha-Strukturen",
+  "title": "Digital-gestützte Physiotherapie bei Parkinson machbar, erhöhte Gehgeschwindigkeit teilweise stärker",
+  "sum": "Gemischte Methoden-Evaluationsstudie an US-Reha-Zentrum mit 32 Parkinson-Patienten (27 mit 6-Monatsdaten), die auf Basis von Dokumentation und Interviews untersucht, wie digitale Technologie in der ambulanten Physiotherapie implementierbar ist und wie Engagement mit klinischen Outcomes korreliert.",
+  "result": "84% schlossen 6-Monatsverfolgung ab. Von 15 Patienten mit niedrigem Technik-Engagement zu Beginn steigerten 9 das Engagement über 6 Monate. Exploratorische Analysen zeigten: Patienten, die Engagement erhöhten, verbesserten ihre schnelle Gehgeschwindigkeit stärker als Hochnutzer (+0,19 ±0,24 vs. −0,06 ±0,18 m/s; p=0,024) und Dual-Task-Leistung besser als Niedrignutzer (−0,19 ±4,11 vs. +2,57 ±2,32 s; p=0,046). Höheres Technologie-Vertrauen korrelierte mit größerem Engagement.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263951",
+  "journal": "J Orthop Sports Phys Ther",
+  "year": "2027",
+  "author": "Tayfur B et al.",
+  "pubdate": "Jan. 2027",
+  "added": "01.01.2027",
+  "doi": "10.2519/jospt.2026.14226",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "USA-Studie, aber Fragestellung von deutschem Reha-Standard unabhängig",
+  "title": "Hochintensive Elektrostimulation plus Exzentrische Übungen nach Kreuzbandriss zeigten keinen zusätzlichen Gewinn",
+  "sum": "Randomisierte, doppelblinde klinische Studie mit 113 Patienten (14–45 Jahre) nach primärer vorderer Kreuzbandrekonstruktion verglich hochintensive neuromuskuläre Elektrostimulation plus hochintensive exzentrische Übungen gegen niedrigintensive Variante, beide integriert in Standardreha. Primäre Outcomes: Quadrizeps-Isokinetik Limb Symmetry Index in Monat 4 und 9.",
+  "result": "Modifizierte Intention-to-Treat-Analyse (n=113) zeigte keine signifikanten Unterschiede zwischen hochintensiver und niedrigintensiver Gruppe beim Quadrizeps-Isokinetik Limb Symmetry Index (primär bei 4 oder 9 Monaten). Ergebnisse konsistent in Behandlungs-vollständiger und dosisadhärenter Analyse. Keine Unterschiede in Sekundärvariablen (isometrische Kraft, Aktivierung, Muskelquerschnittsfläche).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263541",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Temraz Y et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1136/bmjopen-2026-126006",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien, Kasualitätsschluss unsicher, aber Hinweis auf frühzeitige Belastung",
+  "title": "Frühe Vollbelastung nach Kinderorthopädie-OP verband sich mit besserer Funktionalität bei Entlassung",
+  "sum": "Retrospektive Kohortenstudie an saudi-arabischem Krankenhaus mit 525 Kindern (7–17,92 Jahre) nach orthopädischer Operation, die das Verhältnis zwischen initialer Gewichtbelastungs-Vorgabe (WBAT, PWB, NWB) und dokumentiertem Barthel-Score bei Physiotherapie-Entlassung untersuchte. Prämorbide und Entlassungs-Barthel-Werte wurden manuell aus elektronischen Krankenakten extrahiert.",
+  "result": "Mediane Prämorbidität: 85 (IQR 65–90), Entlassung: 70 (IQR 50–85). In HC3-robuster baselinebereinigter Regression war NWB vs. WBAT assoziiert mit 12,10-Punkte-niedrigerem Entlassungs-Score (95% CI −16,07 bis −8,14; p<0,001); PWB zeigte kleinere Assoziation (−3,80; 95% CI −7,34 bis −0,26; p=0,036). Assoziation blieb nach zusätzlicher Anpassung für Liegedauer stabil (−12,15; 95% CI −16,12 bis −8,18).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43228431",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Dersjant R et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/bmjopen-2026-124448",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Niederländische Reha-Struktur vergleichbar, noch keine Ergebnisse publiziert",
+  "title": "Effekt hochintensiven Krafttrainings auf Partizipation von Kindern mit Zerebralparese",
+  "sum": "Randomisierte Studie an niederländischen Reha-Zentren mit 58 Kindern (4–12 Jahre, Gross Motor Function Classification System I–III) vergleicht 12 Wochen hochintensives Funktionskrafttraining plus 8 Stunden Coaching gegen Regelversorgung, mit 24-Wochen-Nachverfolgung. Primäres Outcome ist Goal Attainment Scaling auf Aktivitäts- und Partizipationsebene.",
+  "result": "Studienprotokoll eines laufenden RCT mit festgelegtem primärem Ziel (patientenzentrierte Partizipations- und Aktivitätsziele mittels Goal Attainment Scaling) und definierten Sekundärvariablen (Selbstwahrnehmung, Funktionsfähigkeit, aerobe/anaerobe Leistung, Körperzusammensetzung, körperliche Aktivität, Schlaf).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43222177",
+  "journal": "Ir Med J",
+  "year": "2026",
+  "author": "Ali H et al.",
+  "pubdate": "17.12.2026",
+  "added": "21.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Irisches Gesundheitssystem, Prinzip auf deutsches Dialyse-Management übertragbar",
+  "title": "Dialyseinterne Bewegungstherapie verbessert Kraft und Aktivität bei Hämodialysepatienten",
+  "sum": "Prospektive Beobachtungsstudie an irischer Dialyseklinik mit 88 chronischen Hämodialysepatienten, die mindestens 12 Wochen unter Physiotherapieaufsicht während der Dialyse trainieren, versus historische Vergleichsdaten. Gemessen wurden 60-Sekunden-Sit-to-Stand, 30-Sekunden-Bizeps-Curl und Duke's Activity Status Index.",
+  "result": "60-Sekunden-Sit-to-Stand verbesserte sich von 20,3 ±10,8 auf 22,3 ±9,2 Wiederholungen (p=0,03). 30-Sekunden-Bizeps-Curl: 17 ±6,8 auf 19,9 ±7,2 (p<0,001). Duke's Activity Status Index: 5,41 ±1,6 auf 5,97 ±1,9 (p<0,01). Alle Verbesserungen statistisch signifikant, aber klinisches Ausmaß moderat.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43218520",
+  "journal": "J Neuroeng Rehabil",
+  "year": "2026",
+  "author": "Descollonges M et al.",
+  "pubdate": "22.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12984-026-02168-3",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Französische Reha-Zentren, Prinzipien auf deutsches Reha-Setting übertragbar",
+  "title": "FES-gestützte Fahrradtherapie steigerte aerobe Kapazität nach Schlaganfall stärker als konventionelles Training",
+  "sum": "Randomisierte Studie mit 31 Patienten nach Schlaganfall verglich 8 Wochen Funktionelle Elektrostimulation plus Fahrradfahren gegen konventionelles Cycling, beide zusätzlich zur Standardreha.",
+  "result": "Die FES-Gruppe zeigte einen stärkeren Anstieg der maximalen Sauerstoffaufnahme (V̇O₂peak: +27% vs. +12%; p=0,038) und größere Muskelzunahme in den paretischen Quadrizepsmuskeln (Rektus femoris: +17% vs. +3%, p=0,036; Vastus intermedius: +24,6% vs. +7%, p=0,029). Beide Gruppen verbesserten Gehleistung signifikant, mit Trend zu stärkerer Verbesserung in der FES-Gruppe beim 6-Minuten-Gehtest (+43% vs. +25%, p=0,082).",
+  "aufgenommen": "2027-01-02"
+ }
+]
